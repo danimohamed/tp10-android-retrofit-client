@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Compte REST Client</string>
+    <string name="list_title">Comptes bancaires</string>
+    <string name="add_compte">Ajouter un compte</string>
+</resources>
