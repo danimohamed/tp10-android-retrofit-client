@@ -47,3 +47,4 @@ Hibernate: select c1_0.id,c1_0.date_creation,c1_0.solde,c1_0.type from compte c1
 Hibernate: select c1_0.id,c1_0.date_creation,c1_0.solde,c1_0.type from compte c1_0
 Hibernate: select c1_0.id,c1_0.date_creation,c1_0.solde,c1_0.type from compte c1_0
 Hibernate: select c1_0.id,c1_0.date_creation,c1_0.solde,c1_0.type from compte c1_0
+2026-12-04T22:41:51.464+01:00  WARN 46976 --- [ms-banque-jaxrs] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10m3s339ms989µs800ns).
